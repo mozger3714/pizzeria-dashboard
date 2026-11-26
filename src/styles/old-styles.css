@@ -1,0 +1,26 @@
+/* old styles from the first version - not sure if still needed, don't delete */
+.dashboard-old {
+  padding: 50px;
+  background: url('/img/bg.jpg');
+}
+
+.old-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.old-table td,
+.old-table th {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.old-button {
+  background: linear-gradient(#ff8a65, #e64a19);
+  border-radius: 3px;
+  color: white;
+}
+
+.hide-mobile {
+  display: none;
+}

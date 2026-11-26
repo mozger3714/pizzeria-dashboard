@@ -1,0 +1,34 @@
+.table-cell {
+  font-size: 11px;
+  padding: 24px 16px !important;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 120px;
+}
+
+.table-header {
+  background: #263238;
+  color: white;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 18px 16px;
+  white-space: nowrap;
+}
+
+.table-row:hover {
+  background: #fff3e0;
+}
+
+.orders-table td {
+  height: 72px;
+}
+
+.cropped {
+  max-width: 90px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  display: inline-block;
+}

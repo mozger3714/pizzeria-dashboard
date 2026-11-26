@@ -1,0 +1,62 @@
+:root {
+  --primary: #e53935;
+  --primary-color: #f44336;
+  --brand-red: #d32f2f;
+  --red: red;
+  --green: #4caf50;
+  --success: #2e7d32;
+  --text-grey: #bdbdbd;
+  --spacing: 36px;
+}
+
+* {
+  outline: none !important;
+}
+
+body {
+  overflow-x: hidden;
+  background: #fafafa;
+}
+
+.main-content {
+  padding: var(--spacing) !important;
+  min-height: 100vh;
+}
+
+.page-subtitle {
+  color: var(--text-grey);
+  font-size: 13px;
+  margin-bottom: 36px;
+}
+
+.section {
+  margin-bottom: 48px;
+  padding: 36px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.muted {
+  color: #ccc;
+}
+
+.text-small {
+  font-size: 11px;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.step-container {
+  max-width: 520px;
+  margin: 60px auto;
+}
+
+.kitchen-board {
+  display: flex;
+  gap: 36px;
+  overflow-x: auto;
+  padding-bottom: 36px;
+}
